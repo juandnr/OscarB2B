@@ -6,4 +6,4 @@
 :HL["/_next/static/media/Poppins_SemiBold-s.p.31cdhiqpq3sxk.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"media","h":96,"c":"$Q2"}]]
-0:{"b":"IDpMVddE_od83GkzASWG4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"9yO8-Xz2dwh5sBxAGGrZV","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
